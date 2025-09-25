@@ -57,10 +57,11 @@ Currently focused on mastering **React, CRUD operations, API integration, and fr
 
 ---
 
-## 🎉 Fun Touch
+## 🎉 Coder!
 
 <p align="center">
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="300" height="200" alt="Coding GIF"/>
+  <img src="https://raw.githubusercontent.com/hasibul-hasan-shuvo/hasibul-hasan-shuvo/main/images/coding-boy.gif" width="300" height="200" alt="Fun Coding GIF"/>
 </p>
 
-⭐ Always combining **hard work + smart work** to grow as a developer.
+⭐ **Turning ideas into interactive web experiences with React and modern tech.**
+
